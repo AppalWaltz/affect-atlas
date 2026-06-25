@@ -28,18 +28,6 @@ npm run build      # outputs to dist/
 npm run preview    # serve the build locally
 ```
 
-## Deploy to GitHub Pages
-
-1. Create a repo (e.g. `affect-atlas`) and push this folder to `main`.
-2. In the repo: **Settings → Pages → Build and deployment → Source = GitHub Actions**.
-3. The included workflow (`.github/workflows/deploy.yml`) builds on every push to
-   `main` and sets the Vite `base` to `/<repo-name>/` automatically.
-
-If your repo name is not `affect-atlas`, no change is needed for the Action (it
-reads the repo name). For local builds, set `VITE_BASE=/your-repo-name/` or edit
-the fallback in `vite.config.js`. For Vercel/Netlify or a user/org Pages site, set
-`base` to `/`.
-
 ## Data model
 
 All content lives in `src/data/emotions.json` as a normalized adjacency list:
